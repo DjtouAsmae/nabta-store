@@ -1,0 +1,10 @@
+{
+  "name": "متجر  نبتة للمواد الطبيعية ",
+  "short_name": "نبتة",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f9f2e7",
+  "theme_color": "#23351e"
+}
+
+

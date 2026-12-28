@@ -1,0 +1,136 @@
+:root {
+  --main-color: #23351e;
+  --secondary-color: #e0eac9;
+  --section-color: #f9f2e7;
+  --white-color: #fdfaf8;
+  --light-grey-color: #c8c6c0;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Tajawal", sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: var(--main-color);
+}
+
+
+
+.container {
+  padding-inline : clamp(2rem, 5vw , 8rem);
+}
+
+
+
+.flex {
+  display: flex;
+  column-gap: 2rem ;
+  flex-wrap: wrap;
+}
+
+.flex-center{
+    align-items: center;
+  justify-content: center;
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.heading-primary {
+  font-size: clamp(2.4rem, 5vw + 1rem, 6rem); 
+  text-align: center;
+}
+
+.heading-primary,
+.heading-secondary {
+  color: inherit;
+  letter-spacing: -0.5px;
+  font-weight: 600;
+  line-height: 1.2;
+   margin-bottom: 1.2rem;
+}
+
+.heading-secondary {
+   font-size: clamp(1.4rem, 2vw + 1rem, 2.4rem); 
+}
+
+
+.section-title{
+ margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+
+   & h2 {
+    font-size: clamp(2.2rem, 3vw + 1rem, 2.8rem);
+    color: var(--main-color);
+    line-height: 1.2;
+    text-align: center;
+  }
+  
+  &::after,
+  &::before {
+    content: "";
+    flex: 0.2;
+    height: 1px;
+    background-color: var(--main-color);
+  }
+}
+
+
+.large-text {
+ font-size:  1.8rem;
+  line-height: 1.8;
+   font-weight: 600;
+}
+
+.Medium-text {
+  font-size:  1.6rem;
+  line-height: 1.6;
+}
+
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 500;
+  border: none;
+  border-radius: 30px;
+  background-color: var(--main-color);
+  color: var(--section-color);
+}
+
+
+.shadow {
+  box-shadow: 0 2.4rem 4.8rem rgba(0, 0, 0, 0.175);
+}
+
+.icon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.is-hidden{
+display:none ;
+}
+
+.cart-count.has-items { display: flex; }

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <!-- meta -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="متجر نبتة للمنتجات الطبيعية للعناية ببشرتك وجمالك، من قلب النبتة."
+    />
+
+    <title>متجر نبتة</title>
+    <!-- links  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/media_query.css" />
+    <link rel="icon" href="images/logo.webp" />
+
+    <link rel="apple-touch-icon" href="images/logo.webp" />
+
+    <link rel="manifest" href="manifest.webmanifest" />
+
+    <!-- script door icon -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <!-- script js -->
+    <script defer src="js/script.js"></script>
+  </head>
+
+  <body>
+    <!-------------------------- section header --------------------------------  -->
+    <header class="section-header" id="header">
+      <div class="container">
+        <div class="header-grid">
+          <button
+            class="btn-mobile-nav"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-nav"
+          >
+            <ion-icon
+              class="icon-mobile-nav md hydrated menu"
+              name="menu-outline"
+              role="img"
+              aria-label="menu outline"
+            ></ion-icon>
+            <ion-icon
+              class="icon-mobile-nav md hydrated close"
+              name="close-outline"
+              role="img"
+              aria-label="close outline"
+            ></ion-icon>
+          </button>
+
+          <div class="logo">
+            <img src="images/logo.webp" alt="logo" width="120" height="50" />
+          </div>
+
+          <nav class="nav" id="main-nav">
+            <ul class="nav-list">
+              <li>
+                <a class="nav-link" href="#home"> الرئيسية </a>
+              </li>
+              <li>
+                <a class="nav-link" href="#why">لماذا نبتة </a>
+              </li>
+              <li>
+                <a class="nav-link" href="#product"> المنتجات </a>
+              </li>
+              <li>
+                <a class="nav-link" href="#footer"> تواصل معنا </a>
+              </li>
+            </ul>
+          </nav>
+          <button
+            class="cart-btn"
+            id="cart-btn"
+            type="button"
+            aria-label="سلة التسوق"
+          >
+            <ion-icon name="cart-outline"></ion-icon>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-------------------------- section hero --------------------------------  -->
+    <section class="section-hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="heading-primary">جمال طبيعي من قلب النبتة</h1>
+          <h2 class="heading-secondary">
+            منتجات طبيعية للعناية ببشرتك و جمالك
+          </h2>
+          <a href="#product" class="btn btn-hero">
+            تصفح المنتجات
+            <ion-icon class="icon" name="arrow-back-outline"></ion-icon>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-------------------------- section product --------------------------------  -->
+    <section class="section-product" id="product">
+      <div class="container">
+        <div class="section-title">
+          <h2>منتجاتنا</h2>
+        </div>
+        <nav class="product-filter-nav">
+          <ul class="nav-product">
+            <li>
+              <button class="filter-btn active" data-filter="all" type="button">
+                الكل
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="oils" type="button">
+                زيوت
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="soaps" type="button">
+                صابون
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="creams" type="button">
+                كريم
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="serums" type="button">
+                سيروم
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="products-grid">
+          <!-- JavaScript يملؤها -->
+        </div>
+      </div>
+    </section>
+    <!-------------------------- section why nabta --------------------------------  -->
+    <section class="section-why" id="why">
+      <div class="container">
+        <div class="section-title">
+          <h2>لماذا نبتة ؟</h2>
+        </div>
+        <div class="content-why">
+          <div class="flex flex-center">
+            <ion-icon name="leaf-outline" class="icon-why"></ion-icon>
+            <div>
+              <p class="large-text">تركيبات نباتية</p>
+              <p class="Medium-text">مستخلصات طبيعية امنة</p>
+            </div>
+          </div>
+
+          <div class="flex flex-center">
+            <ion-icon name="repeat-outline" class="icon-why"></ion-icon>
+            <div>
+              <p class="large-text">تغليف قابل للتدوير</p>
+              <p class="Medium-text">لبنة أكثر خضرة</p>
+            </div>
+          </div>
+
+          <div class="flex flex-center">
+            <ion-icon
+              name="shield-checkmark-outline"
+              class="icon-why"
+            ></ion-icon>
+            <div>
+              <p class="large-text">شحن أمن</p>
+              <p class="Medium-text">لأن راحتك تهمنا</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-------------------------- section footer --------------------------------  -->
+    <footer class="section-footer" id="footer">
+      <div class="container">
+        <div class="footer-content flex flex-center">
+          <div class="link-social">
+            <a href="#" class="fa fa-facebook" aria-label="فيسبوك"></a>
+            <a href="#" class="fa fa-instagram" aria-label="أنستغرام"></a>
+            <a href="#" class="fa fa-youtube" aria-label="يوتوب"></a>
+          </div>
+
+          <address class="contacts flex">
+            <p>
+              <ion-icon class="icon" name="time-outline"></ion-icon>
+              <span>
+                <strong> ساعات العمل :</strong> من 9 صباحا - 9 مساءا
+              </span>
+            </p>
+
+            <p>
+              <ion-icon class="icon" name="mail-outline"></ion-icon>
+              <span>info@nabta.com </span>
+            </p>
+
+            <p>
+              <ion-icon class="icon" name="call-outline"></ion-icon>
+              <span>+966 50 123 4567</span>
+            </p>
+          </address>
+
+          <div>
+            <p class="logo-text">نبتة</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--------------------------cart dialog  --------------------------------  -->
+    <dialog id="cart-dialog" class="cart-dialog">
+      <div class="cart-head">
+        <h2 class="large-text">
+          <ion-icon name="cart-outline"></ion-icon> سلة التسوق
+        </h2>
+        <button
+          id="cart-close"
+          class="cart-close"
+          type="button"
+          aria-label="إغلاق السلة"
+        >
+          <ion-icon class="icon-close" name="close-outline"></ion-icon>
+        </button>
+      </div>
+
+      <ul class="cart-list" id="cart-list">
+        <!-- JavaScript يملؤها -->
+      </ul>
+
+      <div class="cart-footer">
+        <p class="cart-total">
+          <span>المجموع الكلي</span>
+          <strong id="cart-total">0 ر.س</strong>
+        </p>
+        <button class="btn btn-checkout" id="checkout-btn" type="button">
+          <ion-icon name="lock-closed-outline"></ion-icon>
+          إتمام الطلب
+        </button>
+        <p id="cart-message" class="cart-message" hidden></p>
+      </div>
+    </dialog>
+
+ <!--------------------------information client  dialog  --------------------------------  -->
+     <dialog id="my-dialog" class="my-dialog shadow">
+       <div class="dialog-body">
+         <button id="close-btn" class="dialog-close" type="button" aria-label="إغلاق">
+        <ion-icon class="icon-close" name="close-outline"></ion-icon>
+      </button>
+
+
+       <div class="dialog-head">
+        <h2 class="large-text">   أكد طلبك الأن  </h2>
+       </div>
+    
+        <div class="field">
+          <ion-icon name="person-outline"></ion-icon>
+          <input type="text" id="name" placeholder="الاسم الكامل" aria-label="الاسم الكامل" />
+        </div>
+
+
+        <div class="field">
+           <ion-icon name="call-outline"></ion-icon>
+          <input type="text" id="phone" placeholder="رقم الهاتف" aria-label="رقم الهاتف"  />
+        </div>
+
+ <button id="confirm-btn" class=" btn confirm-btn">تأكيد الشراء</button>
+
+
+  </div>
+     
+     
+    </dialog>
+  </body>
+</html>
