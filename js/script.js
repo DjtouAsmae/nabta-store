@@ -339,15 +339,22 @@ function showMessage(text, className, { withCheck = false } = {}) {
   infoDialog.appendChild(p);
 }
 
-function closeMobileNav() {
-  headerEl.classList.remove("nav-open");
-  btnNav?.setAttribute("aria-expanded", "false");
-}
 
 function clearFields() {
   infoDialog.querySelectorAll("input").forEach(function (input) {
     input.value = "";
   });
+}
+
+
+
+function setMobileNavOpen(open, { restoreFocus = false } = {}) {
+  headerEl?.classList.toggle("nav-open", open);
+  btnNav?.setAttribute("aria-expanded", String(open));
+
+  if (!open && restoreFocus) {
+    btnNav?.focus();
+  }
 }
 
 // 4. الأحداث
@@ -468,15 +475,22 @@ cartDialog.addEventListener("close", () => {
   cartMessage.hidden = true;
 });
 
-btnNav.addEventListener("click", () => {
-  const isOpen = headerEl.classList.toggle("nav-open");
-  btnNav.setAttribute("aria-expanded", String(isOpen));
+
+btnNav?.addEventListener("click", () => {
+  const nextState = !headerEl?.classList.contains("nav-open");
+  setMobileNavOpen(nextState);
 });
 
 navLinks.forEach((link) => {
-  link.addEventListener("click", () => {
-    closeMobileNav();
-  });
+  link.addEventListener("click", () => setMobileNavOpen(false));
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+
+  if (headerEl?.classList.contains("nav-open")) {
+    setMobileNavOpen(false, { restoreFocus: true });
+  }
 });
 
 // 5. الرسم الأول:
